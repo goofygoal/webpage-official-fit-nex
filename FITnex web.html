@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fit Nexus Gear</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+    }
+    header {
+      background-color: #111;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      background: url('your-banner-image.jpg') no-repeat center center/cover;
+      color: white;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+    .product {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      padding: 1rem;
+      text-align: center;
+    }
+    .product img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    .sizes {
+      margin-top: 10px;
+    }
+    .sizes select {
+      padding: 5px;
+      border-radius: 5px;
+    }
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Fit Nexus Gear</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Premium Sports Gear for Champions</h2>
+    <p>Shop balls, jerseys, and more – quality gear at unbeatable prices.</p>
+  </section>
+
+  <section class="products">
+    <div class="product">
+      <img src="ucl-25-24-final-ball.jpg" alt="UCL 25/24 Final Ball">
+      <h3>UCL 25/24 Final Ball</h3>
+      <p>$50</p>
+      <div class="sizes">
+        <label for="size1">Size:</label>
+        <select id="size1">
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+        </select>
+      </div>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="jersey.jpg" alt="Team Jersey">
+      <h3>Team Jersey</h3>
+      <p>$40</p>
+      <div class="sizes">
+        <label for="size2">Size:</label>
+        <select id="size2">
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+        </select>
+      </div>
+      <button>Add to Cart</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Fit Nexus Gear. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    const cartButtons = document.querySelectorAll('button');
+    cartButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        alert('Item added to cart!');
+      });
+    });
+  </script>
+</body>
+</html>
